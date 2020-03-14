@@ -31,7 +31,7 @@ steps to follow:
   "password": "@database_password"
 }
 ```
-1. Make sure that the database defined in `credentials.json` is already created, if not, do so.
+7. Make sure that the database defined in `credentials.json` is already created, if not, do so.
 
 With all those steps done, navigate in the console to the project-folder and type `npm run back` to start the app.
 The app will now create the tables in the defined database, if not already done. The app is now reachable by the IP-Address of the machine on port 3030
