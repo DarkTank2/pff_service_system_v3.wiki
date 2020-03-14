@@ -23,8 +23,7 @@ steps to follow:
 1. Navigate to the folder backend with `cd backend`
 1. Run `npm install` to install all dependencies necessary
 1. In folder `@/backend/src/utilities/` create a file called `credentials.json`
-1. Said file must contain following data:
-```javascript
+1. Said file must contain following data: ```javascript
 {
   "database": "@databasename",
   "username": "@database_username",
